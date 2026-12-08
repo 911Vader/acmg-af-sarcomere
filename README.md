@@ -83,7 +83,7 @@ docker run --rm -v "$PWD":/work -w /work acmg-af-sarcomere:1.0.0 \
 
 The *Container image* GitHub Action builds the same image on every release
 and publishes it as `ghcr.io/911vader/acmg-af-sarcomere:<tag>`.
-Image ID: <!-- TODO: paste the digest from the Action's summary (sha256:...) -->
+Image ID: `ghcr.io/911vader/acmg-af-sarcomere:1.0.0@sha256:46c5842efb873ff79b5c1950224db0edd1ff1037763681b2ccf49680b645ad6f`
 
 ### Troubleshooting
 
