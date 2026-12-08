@@ -77,3 +77,18 @@ Each entry: the decision, why, and where it is set.
 - 2026-11-25: **Container image.** Built from `pixi.lock` with the course
   Dockerfile by a GitHub Action on each release, so no one needs Docker
   installed to get it.
+
+- 2026-12-08: **Fixes from the reproduce report (#13).** The conda-forge
+  `quarto` activation script exports its paths without quotes, so the report
+  does not render when the project path contains a space. We do not patch the
+  installed package; the README's Troubleshooting section says to clone into a
+  path without spaces and links the workaround in #13. The alt text of the
+  frequency figure (`fig-direction` in `reports/af-acmg-report.qmd`) now
+  describes the benign-label bar as split between blue, orange and grey,
+  without numbers, so it stays true if the data change.
+
+- 2026-12-08: **Release 1.0.0.** The capstone hand-in is version 1.0.0
+  (`CITATION.cff`, `pixi.toml`), released as the Git tag `v1.0.0`. The
+  *Container image* Action tags the image with the release tag without its
+  leading "v" (`ghcr.io/911vader/acmg-af-sarcomere:1.0.0`), the same tag that
+  `containers/apptainer.def` and the README use.
