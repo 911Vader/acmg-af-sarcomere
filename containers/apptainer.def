@@ -2,9 +2,9 @@
 # Build on Linux (or WSL2, or the cluster) after pushing the Docker image:
 #   apptainer build containers/acmg-af-sarcomere.sif containers/apptainer.def
 # Or straight from a local Docker image, without this file:
-#   apptainer build containers/acmg-af-sarcomere.sif docker-daemon://acmg-af-sarcomere:0.1.0
+#   apptainer build containers/acmg-af-sarcomere.sif docker-daemon://acmg-af-sarcomere:1.0.0
 Bootstrap: docker
-From: ghcr.io/911vader/acmg-af-sarcomere:0.1.0
+From: ghcr.io/911vader/acmg-af-sarcomere:1.0.0
 
 %runscript
     exec /entrypoint.sh "$@"

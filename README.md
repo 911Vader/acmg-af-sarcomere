@@ -76,14 +76,24 @@ The image is built from `pixi.lock`, so it has exactly the same packages:
 
 ```bash
 docker build --platform linux/amd64 -f containers/Dockerfile \
-  --build-arg ENV_NAME=default -t acmg-af-sarcomere:0.1.0 .
-docker run --rm -v "$PWD":/work -w /work acmg-af-sarcomere:0.1.0 \
+  --build-arg ENV_NAME=default -t acmg-af-sarcomere:1.0.0 .
+docker run --rm -v "$PWD":/work -w /work acmg-af-sarcomere:1.0.0 \
   bash -c "python scripts/download_data.py && snakemake --cores 2"
 ```
 
 The *Container image* GitHub Action builds the same image on every release
 and publishes it as `ghcr.io/911vader/acmg-af-sarcomere:<tag>`.
 Image ID: <!-- TODO: paste the digest from the Action's summary (sha256:...) -->
+
+### Troubleshooting
+
+If the path of the project folder contains a space (for example
+`~/Library/Application Support/...`), `pixi run report` (and so
+`pixi run reproduce`) fails with `No such file or directory`: the activation
+script of the conda-forge `quarto` package exports its paths without quotes,
+so they are cut at the space. Clone the repository into a path without spaces.
+A workaround that keeps the folder where it is is given in issue
+[#13](https://github.com/911Vader/acmg-af-sarcomere/issues/13).
 
 ## Hardware
 

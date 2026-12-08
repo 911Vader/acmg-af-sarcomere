@@ -11,9 +11,9 @@
 #
 # Build from the project folder (lesson 08):
 #   docker build --platform linux/amd64 -f containers/Dockerfile \
-#     --build-arg ENV_NAME=default -t acmg-af-sarcomere:0.1.0 .
+#     --build-arg ENV_NAME=default -t acmg-af-sarcomere:1.0.0 .
 # Run a command with the project folder mounted at /work:
-#   docker run --rm -v "$PWD":/work -w /work acmg-af-sarcomere:0.1.0 bash -c "python scripts/download_data.py && snakemake --cores 2"
+#   docker run --rm -v "$PWD":/work -w /work acmg-af-sarcomere:1.0.0 bash -c "python scripts/download_data.py && snakemake --cores 2"
 
 ARG PIXI_VERSION=0.83.0
 

@@ -9,8 +9,8 @@ authors:
     affiliation: "Mohamed bin Zayed University of Artificial Intelligence"
 repository-code: "https://github.com/911Vader/acmg-af-sarcomere"
 license: MIT
-version: 0.1.0
-date-released: "2026-12-01"
+version: 1.0.0
+date-released: "2026-12-08"
 keywords:
   - reproducibility
   - variant interpretation

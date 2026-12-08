@@ -7,7 +7,7 @@ authors = ["Ghaya Alkamali"]
 channels = ["conda-forge", "bioconda"]
 # bcftools and htslib have no Windows builds: use WSL2 on Windows.
 platforms = ["linux-64", "osx-arm64", "osx-64"]
-version = "0.1.0"
+version = "1.0.0"
 
 [dependencies]
 python = "3.13.*"

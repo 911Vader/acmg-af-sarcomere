@@ -134,7 +134,7 @@ frequencies**, which reproduces the misconfiguration.
 ```{python}
 #| label: fig-direction
 #| fig-cap: "Direction of the frequency evidence for each ClinVar label, with and without gnomAD frequencies. Blue: benign evidence (BA1 or BS1). Orange: pathogenic evidence (PM2). Grey: neither. Numbers in the bars are variant counts."
-#| fig-alt: "Four horizontal stacked bars, two per ClinVar label (benign and pathogenic), one bar with gnomAD frequencies and one without. Without frequencies both bars are entirely orange: every variant receives PM2. With frequencies, the benign-label bar is largely blue (BA1 or BS1), and the pathogenic-label bar stays almost entirely orange. The exact counts are in the table that follows."
+#| fig-alt: "Four horizontal stacked bars, two per ClinVar label (benign and pathogenic), one bar with gnomAD frequencies and one without. Without frequencies both bars are entirely orange: every variant receives PM2. With frequencies, the benign-label bar is split between blue (BA1 or BS1), orange (PM2) and grey (neither), and the pathogenic-label bar stays almost entirely orange. The exact counts are in the table that follows."
 BLUE, ORANGE, GREY = "#2a78d6", "#eb6834", "#b8b7b2"
 parts = [("benign_direction", "benign (BA1/BS1)", BLUE),
          ("pathogenic_direction", "pathogenic (PM2)", ORANGE),
